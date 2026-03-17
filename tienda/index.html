@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Piñatas - Proyecto POO</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 30px;
+            border-bottom: 1px solid #334155;
+        }
+
+        h2 {
+            color: #22d3ee;
+        }
+
+        code {
+            background-color: #1e293b;
+            padding: 10px;
+            display: block;
+            white-space: pre-wrap;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e293b;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Gestión - Limones Piñateros</h1>
+    <p>Proyecto de Programación Orientada a Objetos en Python</p>
+</header>
+
+<section>
+    <h2> Descripción del Proyecto</h2>
+    <div class="card">
+        Esta aplicación fue desarrollada en Python utilizando el paradigma de 
+        Programación Orientada a Objetos. El sistema permite gestionar clientes,
+        piñatas y pedidos dentro de una tienda.
+    </div>
+</section>
+
+<section>
+    <h2> Conceptos Aplicados</h2>
+    <div class="card">
+         Creación de clases<br>
+         Atributos y encapsulamiento<br>
+        Constructores (__init__)<br>
+         Métodos<br>
+         Instanciación de objetos<br>
+         Relaciones entre clases
+    </div>
+</section>
+
+<section>
+    <h2>Clases del Sistema</h2>
+    <div class="card">
+        <strong>Cliente</strong><br>
+        id_cliente, nombre, telefono, email, direccion
+    </div>
+
+    <div class="card">
+        <strong>Pinata</strong><br>
+        id_pinata, nombre, precio, stock
+    </div>
+
+    <div class="card">
+        <strong>DetallePedido</strong><br>
+        pinata, cantidad, subtotal
+    </div>
+
+    <div class="card">
+        <strong>Pedido</strong><br>
+        cliente, fecha_pedido, fecha_entrega, detalles, total
+    </div>
+</section>
+
+<section>
+    <h2>Ejemplo de Código (Python)</h2>
+    <code>
+class Cliente:
+    def __init__(self, id_cliente, nombre, telefono, email, direccion):
+        self.id_cliente = id_cliente
+        self.nombre = nombre
+        self.telefono = telefono
+        self.email = email
+        self.direccion = direccion
+    </code>
+</section>
+
+<section>
+    <h2> Resultado</h2>
+    <div class="card">
+        El sistema permite crear objetos Cliente, agregar Piñatas a un Pedido,
+        calcular subtotales automáticamente y mostrar el total del pedido.
+    </div>
+</section>
+
+<footer>
+    <p>Ingeniería en Desarrollo de Software</p>
+    <p>Actividad 2 - Programación Orientada a Objetos</p>
+</footer>
+
+</body>
+</html>
